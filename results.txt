@@ -1,0 +1,37 @@
+Descriptive Statistics
+Mean: 2.8125
+Median: 2.75
+Population Variance: 1.55859375
+Sample Variance: 1.78125
+Standard Deviation: 1.248436522214886
+
+Vector Analysis
+Dot Product: 56
+
+Relationship Between Study Hours and Quiz Marks
+Covariance: 21.303571428571427
+Correlation: 0.9949972141058697
+
+Outlier Experiment
+
+Original Mean: 2.8125
+New Mean: 5.3125
+Original Median: 2.75
+New Median: 2.75
+Original Variance: 1.55859375
+New Variance: 56.24609375
+
+Constant Vector Test
+
+Standard Deviation: 0.0
+Correlation: Undefined (zero standard deviation)
+
+Gradient Descent Results
+
+Learning Rate 0.01
+Initial Loss: 25.0
+Final Loss: 3.45219585315372
+
+Learning Rate 0.1
+Initial Loss: 25.0
+Final Loss: 7.957171782526972e-09
